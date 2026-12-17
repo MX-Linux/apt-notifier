@@ -1,5 +1,5 @@
-# Languages codes with translation completness  >= 5%
-# generated with tx-complete.sh at Mon, 25 Mar 2024 17:31:02 -0500
+# Languages codes with translation completness  >= 25%
+# generated with tx-complete.sh at Sat, 12 Dec 2026 17:50:13 -0500
    Nr.		Cnt.	 Compl.		Code		Language
    ---		----	 ------		----		--------
      1		  83	   100%    	ca      	ca	Catalan; Valencian
@@ -26,25 +26,17 @@
     22		  83	   100%    	sv      	sv	Swedish
     23		  83	   100%    	tr      	tr	Turkish
     24		  82	    98%    	ru_RU   	ru	Russian @ Russian Federation
-    25		  80	    96%    	sq      	sq	Albanian
+    25		  81	    97%    	sq      	sq	Albanian
     26		  79	    95%    	nl_BE   	nl	Dutch; Flemish @ Belgium
     27		  72	    86%    	da      	da	Danish
     28		  69	    83%    	fil_PH  		Filipino @ Philippines
-    29		  52	    62%    	fa      	fa	Persian
-    30		  48	    57%    	sk      	sk	Slovak
-    31		  44	    53%    	am      	am	Amharic
-    32		  44	    53%    	hr      	hr	Croatian
-    33		  44	    53%    	lt      	lt	Lithuanian
-    34		  35	    42%    	th      	th	Thai
-    35		  30	    36%    	zh_TW   	zh	Chinese @ Taiwan, Province of China
-    36		  26	    31%    	zh_CN   	zh	Chinese @ China
-    37		  24	    28%    	he_IL   	he	Hebrew @ Israel
-    38		   9	    10%    	ro      	ro	Romanian; Moldavian; Moldovan
-    39		   9	    10%    	uk      	uk	Ukrainian
-    40		   8	     9%    	nb_NO   	nb	Bokmål, Norwegian; Norwegian Bokmål @ Norway
-    41		   7	     8%    	is      	is	Icelandic
-    42		   6	     7%    	bg      	bg	Bulgarian
-    43		   6	     7%    	vi      	vi	Vietnamese
-    44		   5	     6%    	ar      	ar	Arabic
-    45		   5	     6%    	id      	id	Indonesian
-    46		   5	     6%    	kk      	kk	Kazakh
+    29		  64	    77%    	ka      	ka	Georgian
+    30		  52	    62%    	fa      	fa	Persian
+    31		  48	    57%    	sk      	sk	Slovak
+    32		  45	    54%    	lt      	lt	Lithuanian
+    33		  44	    53%    	am      	am	Amharic
+    34		  44	    53%    	hr      	hr	Croatian
+    35		  35	    42%    	th      	th	Thai
+    36		  30	    36%    	zh_TW   	zh	Chinese @ Taiwan, Province of China
+    37		  26	    31%    	zh_CN   	zh	Chinese @ China
+    38		  24	    28%    	he_IL   	he	Hebrew @ Israel

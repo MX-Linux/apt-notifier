@@ -1,0 +1,306 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the apt-notifier package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Temuri Doghonadze <temuri.doghonadze@gmail.com>, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: apt-notifier\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-01-28 02:38+0100\n"
+"PO-Revision-Date: 2017-05-11 01:14+0000\n"
+"Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>, 2026\n"
+"Language-Team: Georgian (https://app.transifex.com/anticapitalista/teams/10162/ka/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ka\n"
+"Plural-Forms: nplurals=2; plural=(n!=1);\n"
+
+msgid "$count new updates available"
+msgstr "ხელმისაწვდომია $count ახალი განახლება"
+
+msgid "0 updates available"
+msgstr "ხელმისაწვდომია 0 განახლება"
+
+msgid "1 new update available"
+msgstr "ხელმისაწვდომია 1 განახლება"
+
+msgid "About"
+msgstr "შესახებ"
+
+msgid "About MX Updater"
+msgstr "MX Updater-ის შესახებ"
+
+msgid "Auto-update"
+msgstr "ავტოგანახლება"
+
+msgid "Auto-update dpkg log(s)"
+msgstr ""
+
+msgid "Auto-update log(s)"
+msgstr "ავტოგანახლების ჟურნალი"
+
+msgid "Automatically answer 'yes' to all prompts during full/basic upgrade"
+msgstr "ავტომატურად პასუხი 'დიახ' ყველა კითხვაზე საბაზისო/სრული განახლებსიას"
+
+msgid "Automatically answer 'yes' to all prompts during upgrade"
+msgstr "განახლებისას ყველა კითხვაზე ავტომატურად გაეცემა პასუხი 'დიახ'"
+
+msgid "Cancel"
+msgstr "გაუქმება"
+
+msgid "Changelog"
+msgstr "ცვლილებების ჟურნალი"
+
+msgid "Check for Updates"
+msgstr "განახლებების &შემოწმება"
+
+msgid "Close"
+msgstr "დახურვა"
+
+msgid "For a less detailed view see 'Auto-update dpkg log(s)' or 'History'."
+msgstr ""
+
+msgid "Hide until updates available"
+msgstr "დამალვა, სანამ განახლებები იქნება ხელმისაწვდომი"
+
+msgid "History"
+msgstr "ისტორია"
+
+msgid "Icons"
+msgstr "ხატულები"
+
+msgid "Left-click behaviour   (when updates are available)"
+msgstr "მარცხენა წკაპის ქცევა   (როცა განახლებები ხელმისაწვდომია)"
+
+msgid "License"
+msgstr "ლიცენზია"
+
+msgid "MX Auto-update  --  unattended-upgrades dpkg log viewer"
+msgstr ""
+
+msgid "MX Auto-update  --  unattended-upgrades log viewer"
+msgstr ""
+
+msgid "MX Package Installer"
+msgstr "MX-ის პაკეტების დამყენებელი"
+
+#. The autostart desktop entry name will be shown within the list of autostart
+#. entries.
+#. The desktop entry name will be displayed within the menu.
+msgid "MX Updater"
+msgstr "MX Updater"
+
+msgid "MX Updater Help"
+msgstr "MX Updater-ის განახლება"
+
+msgid "MX Updater preferences"
+msgstr "MX Updater-ის მორგება"
+
+msgid "MX Updater--View and Upgrade, previewing: basic upgrade"
+msgstr ""
+
+msgid "MX Updater--View and Upgrade, previewing: full upgrade"
+msgstr ""
+
+msgid "No logs found."
+msgstr "ჟურნალი აღმოჩენილი არაა."
+
+msgid "No unattended-upgrades dpkg log(s) found."
+msgstr ""
+
+msgid "No updates available"
+msgstr "განახლებების ვერ ვიპოვე"
+
+msgid "Other options"
+msgstr "სხვა პარამეტრები"
+
+msgid "Preferences"
+msgstr "მორგება"
+
+msgid "Press 'h' for help, 'q' to quit"
+msgstr ""
+
+msgid "Quit"
+msgstr "გასვლა"
+
+msgid "Reload"
+msgstr "თავიდან ჩატვირთვა"
+
+msgid ""
+"Reload the package information to become informed about new, removed or "
+"upgraded software packages. (apt-get update)"
+msgstr ""
+"პაკეტების ინფორმაციის თავიდან ჩატვირთვა, რომ ცნობილი გახდეს ახალი, წაშლილი, "
+"ან განახლებული პროგრამული პაკეტების შესახებ. (apt-get update)"
+
+msgid "Restart MX Updater"
+msgstr "MX Updater-ის გადატვირთვა"
+
+msgid "Running apt-get autoremove, if you are unsure type 'n'."
+msgstr ""
+"გაეშვება apt-get autoremove. თუ დარწმუნებული არ ბრძანდებით, შეიყვანეთ 'n'."
+
+msgid ""
+"Switches the type of Upgrade that will be performed, alternating back and "
+"forth between 'full upgrade' and 'basic upgrade'."
+msgstr ""
+"გადართავს შესასრულებელი განახლების ტიპს 'სრულ განახლებასა' და 'საბაზისო "
+"განახლებას' შორის."
+
+msgid "Synaptic Help"
+msgstr "Synaptic-ის დახმარება"
+
+msgid "Tray applet to notify of system and application updates"
+msgstr ""
+
+msgid "Unattended-upgrades"
+msgstr "უყურადღებო გაუმჯობესებები"
+
+msgid "Unneeded packages are installed that can be removed."
+msgstr ""
+"არასაჭირო პაკეტები, რომლებიც დაყენებულია და რომლების წაშლაც შესაძლებელია."
+
+msgid "Updates"
+msgstr "განახლებები"
+
+msgid "Upgrade mode"
+msgstr "განახლების რეჟიმი"
+
+msgid "Upgrade using Synaptic"
+msgstr "განახლება Syntapic-ით"
+
+msgid "Using basic upgrade (not recommended)"
+msgstr "გამოიყენება საბაზისო განახლება (რეკომენდებული არაა)"
+
+msgid "Using full upgrade"
+msgstr "გამოიყენება სრული განახლება"
+
+msgid "View and Upgrade"
+msgstr "ნახვა და განახლება"
+
+msgid "You have $count new updates available"
+msgstr "თქვენთვის ხელმისაწვდომია $count ახალი განახლება"
+
+msgid "You have 1 new update available"
+msgstr "თქვენთვის ხელმისაწვდომია 1 ახალი განახლება"
+
+#. TRANSLATORS: Fill in all plural forms. The parenthesized expression '{num}'
+#. is replaced by the actual number of updates available at runtime.
+#. For the singular form, you can replace '{num}' with 'one'.
+#. Example with 2 plural forms:
+#. msgstr[0] -> singular form: use 'one new update' or '{num} new update'.
+#. msgstr[1] -> plural form: use '{num} new updates'.
+#, python-brace-format
+msgid "You have {num} new update available"
+msgid_plural "You have {num} new updates available"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "automatically close terminal window when full/basic upgrade complete"
+msgstr ""
+"ტერმინალის ფანჯრის ავტომატური დახურვა, როცა სრული/საბაზისო განახლება "
+"დასრულდება"
+
+msgid "automatically close terminal window when upgrade complete"
+msgstr "ტერმინალის ფანჯრის ავტომატური დახურვა, როცა განახლება დასრულდება"
+
+msgid "basic upgrade"
+msgstr "საბაზისო განახლება"
+
+msgid "basic upgrade complete (or was canceled)"
+msgstr "საბაზისო განახლება დასრულდა (ან გაუქმდა)"
+
+msgid "check for autoremovable packages after full/basic upgrade"
+msgstr ""
+"ავტომატურად წაშლადი პაკეტების შემოწმება სრული/საბაზისო განახლების შემდეგ"
+
+msgid "classic"
+msgstr "კლასიკური"
+
+msgid "full upgrade"
+msgstr "სრული განახლება"
+
+msgid "full upgrade   (recommended)"
+msgstr "სრული განახლება   (რეკომენდებულია)"
+
+msgid "full upgrade complete (or was canceled)"
+msgstr "სრული განახლება დასრულდა (ან გაუქმდა)"
+
+msgid "opens MX Updater 'View and Upgrade' window"
+msgstr ""
+
+msgid "opens Synaptic"
+msgstr "გახსნის Synaptic-ს"
+
+msgid "press any key to close"
+msgstr "დასახურად დააჭირეთ ნებისმიერ ღილაკს"
+
+msgid "press any key to stop automatic closing"
+msgstr ""
+
+msgid "pulse"
+msgstr "პულსი"
+
+msgid "start MX Updater at login"
+msgstr ""
+
+msgid "switch to basic upgrade"
+msgstr "გადართვა საბაზისო განახლებაზე"
+
+msgid "switch to full upgrade"
+msgstr "გადართვა სრულ განახლებაზე"
+
+msgid "this terminal window can now be closed"
+msgstr "ეს ტერმინალი ახლა შეგიძლიათ, დახუროთ"
+
+msgid "update automatically   (will not add new or remove existing packages)"
+msgstr ""
+"ავტომატური განახლება    (პაკეტების არც დამატება მოხდება, არც არსებულების "
+"წაშლა)"
+
+msgid "upgrade"
+msgstr "გაუმჯობესება"
+
+msgid "use desktop notifications"
+msgstr ""
+
+msgid "use transparent interior for no-updates wireframe"
+msgstr ""
+
+msgid "wireframe"
+msgstr "wireframe"
+
+#. TRANSLATORS: Fill in all plural forms. The parenthesized expression '{num}'
+#. is replaced by the actual number of updates available at runtime.
+#. For the singular form, you can replace '{num}' with 'one'.
+#. Example with 2 plural forms:
+#. msgstr[0] -> singular form: use 'one new update' or '{num} new update'.
+#. msgstr[1] -> plural form: use '{num} new updates'.
+#, python-brace-format
+msgid "{num} new update available"
+msgid_plural "{num} new updates available"
+msgstr[0] ""
+msgstr[1] ""
+
+#. TRANSLATORS:
+#. This autostart desktop entry comment will be shown within 'Session and
+#. Startup' (Autostart).
+msgid "An applet to show updates"
+msgstr "აპლეტი განახლებების საჩვენებლად"
+
+#. TRANSLATORS:
+#. This desktop entry comment will be shown within the menu.
+msgid "Re-enable MX Updater icon even if no updates available"
+msgstr ""
+
+msgid "Enable Auto-update"
+msgstr "ავტოგანახლების ჩართვა"
+
+msgid "Disable Auto-update"
+msgstr "ავტოგანახლების გათიშვა"

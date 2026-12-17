@@ -5,7 +5,7 @@
 # 
 # Translators:
 # James Bowlin <BitJam@gmail.com>, 2022
-# Wallon Wallon, 2024
+# Wallon <wallon@ik.me>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +14,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2022-01-28 02:38+0100\n"
 "PO-Revision-Date: 2017-05-11 01:14+0000\n"
-"Last-Translator: Wallon Wallon, 2024\n"
+"Last-Translator: Wallon <wallon@ik.me>, 2026\n"
 "Language-Team: French (Belgium) (https://app.transifex.com/anticapitalista/teams/10162/fr_BE/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -48,12 +48,12 @@ msgstr "Journ(al/aux) de mise à jour automatique"
 
 msgid "Automatically answer 'yes' to all prompts during full/basic upgrade"
 msgstr ""
-"Répondre automatiquement « oui » à tous les messages lors de la mise à jour "
+"Répondre automatiquement « oui » à tous les messages lors de la mise à jour "
 "complète ou basique"
 
 msgid "Automatically answer 'yes' to all prompts during upgrade"
 msgstr ""
-"Répondre automatiquement « oui » à toutes les questions pendant la mise à "
+"Répondre automatiquement « oui » à toutes les questions pendant la mise à "
 "jour"
 
 msgid "Cancel"
@@ -70,8 +70,8 @@ msgstr "Quitter"
 
 msgid "For a less detailed view see 'Auto-update dpkg log(s)' or 'History'."
 msgstr ""
-"Pour une vue moins détaillée, voir « Journ(al/aux) dpkg de mise à jour "
-"automatique » ou « Historique »."
+"Pour une vue moins détaillée, voir « Journ(al/aux) dpkg de mise à jour "
+"automatique » ou « Historique »."
 
 msgid "Hide until updates available"
 msgstr "Cacher jusqu’à ce que des mises à niveau soient disponibles"
@@ -90,12 +90,13 @@ msgstr "Licence"
 
 msgid "MX Auto-update  --  unattended-upgrades dpkg log viewer"
 msgstr ""
-"MX Mise-à-jour-auto -- visionneuse des journaux dpkg de mise à niveau "
-"silencieuse"
+"MX Mise à jour automatique -- visionneuse des journaux dpkg pour les mises à"
+" jour automatiques « unattended-upgrades »"
 
 msgid "MX Auto-update  --  unattended-upgrades log viewer"
 msgstr ""
-"MX Mise-à-jour-auto -- visionneuse des journaux de mise à niveau silencieuse"
+"MX Mise à jour automatique -- visionneuse des journaux des mises à jour "
+"automatiques « unattended-upgrades »"
 
 msgid "MX Package Installer"
 msgstr "MX Installateur de paquets"
@@ -138,7 +139,7 @@ msgid "Preferences"
 msgstr "Préférences"
 
 msgid "Press 'h' for help, 'q' to quit"
-msgstr "Appuyez « h » pour obtenir de l’aide, « q » pour quitter"
+msgstr "Appuyez « h » pour obtenir de l’aide, « q » pour quitter"
 
 msgid "Quit"
 msgstr "Quitter"
@@ -159,15 +160,15 @@ msgstr "Relancer MX Mise à jour apt-notifier"
 
 msgid "Running apt-get autoremove, if you are unsure type 'n'."
 msgstr ""
-"Lancement de apt-get autoremove; si vous n’êtes pas sûr•e de vous, entrez « "
-"n »."
+"Lancement de apt-get autoremove; si vous n’êtes pas sûr•e de vous, entrez "
+"« n »."
 
 msgid ""
 "Switches the type of Upgrade that will be performed, alternating back and "
 "forth between 'full upgrade' and 'basic upgrade'."
 msgstr ""
-"Modifie le type de mise à niveau réalisée, alternativement « complète » ou «"
-" basique »."
+"Modifie le type de mise à niveau réalisée, alternativement « complète » ou "
+"« basique »."
 
 msgid "Synaptic Help"
 msgstr "Aide Synaptic"
@@ -252,7 +253,7 @@ msgid "full upgrade complete (or was canceled)"
 msgstr "Mise à jour complète terminée (ou annulée)"
 
 msgid "opens MX Updater 'View and Upgrade' window"
-msgstr "ouvre la fenêtre « Voir et mettre à niveau » de MX Mise à jour"
+msgstr "ouvre la fenêtre « Voir et mettre à niveau » de MX Mise à jour"
 
 msgid "opens Synaptic"
 msgstr "lance Synaptic"

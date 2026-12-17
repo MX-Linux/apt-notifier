@@ -32,7 +32,9 @@ fi
 
 # use nala if needed
 #
-APT_NOTIFIERRC="/home/$(logname)/.config/apt-notifierrc"
+# login user and home (logname alone fails e.g. in xrdp sessions)
+. /usr/lib/apt-notifier/shlib/updater_login
+APT_NOTIFIERRC="$(login_home)/.config/apt-notifierrc"
 
 UpgradeType=$(     grep -oP '^UpgradeType=\K.*'      "$APT_NOTIFIERRC" 2>/dev/null)
 UpgradeAssumeYes=$(grep -oP '^UpgradeAssumeYes=\K.*' "$APT_NOTIFIERRC" 2>/dev/null)

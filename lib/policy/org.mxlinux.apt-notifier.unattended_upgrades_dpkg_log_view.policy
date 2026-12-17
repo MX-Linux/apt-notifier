@@ -10,11 +10,11 @@
   <vendor_url>https://mxlinux.org</vendor_url>
   <action id="org.mxlinux.apt-notifier.unattended_upgrades_dpkg_log_view">
     <description>Run MX Linux application</description>
-    <message gettext-domain="apt-notifier">Reload</message>
+    <message gettext-domain="apt-notifier">Auto-update dpkg log(s)</message>
     <icon_name>apt-notifier</icon_name>
     <defaults>
-      <allow_any>yes</allow_any>
-      <allow_inactive>yes</allow_inactive>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
       <allow_active>yes</allow_active>
     </defaults>
     <annotate key="org.freedesktop.policykit.exec.path">/usr/bin/apt-notifier_unattended_upgrades_dpkg_log_view</annotate>

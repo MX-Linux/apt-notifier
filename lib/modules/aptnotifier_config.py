@@ -19,6 +19,28 @@ from configparser import ConfigParser
 from pathlib import Path
 
 
+def login_uid():
+    """
+    uid of the user who logged in to this session:
+    1. logname (login user of the session)
+    2. when running as root: the user who called pkexec or sudo
+    3. the current user
+    logname fails in sessions without a utmp entry, e.g. xrdp.
+    """
+    name = run([ "/usr/bin/logname" ], capture_output=True, text=True).stdout.strip()
+    if name:
+        try:
+            return pwd.getpwnam(name).pw_uid
+        except KeyError:
+            pass
+    if os.geteuid() == 0:
+        for var in [ "PKEXEC_UID", "SUDO_UID" ]:
+            uid = os.environ.get(var, "")
+            if uid.isdigit():
+                return int(uid)
+    return os.getuid()
+
+
 class AptNotifierConfig:
     """
     Access apt-notifier config settings
@@ -33,9 +55,7 @@ class AptNotifierConfig:
         /usr/local/share/apt-notifier/conf/apt-notifier.conf.d/*.conf
         """
 
-        logname = run([ "/usr/bin/logname" ], capture_output=True, text=True).stdout.strip()
-        logid   = run([ "/usr/bin/id", "-u", logname ], capture_output=True, text=True).stdout.strip()
-        home = pwd.getpwuid(int(logid))[5]
+        home = pwd.getpwuid(login_uid())[5]
         self.__home = home
 
         self.__user_conf_file = {}
@@ -231,8 +251,8 @@ domain                   = antiX
         try:
             conpar.read_string(user_config)
         except Exception as e:
-            print(f"Error: In user config file '{user_config_file}'")
-            print(f">>>: Config items ignored!")
+            print(f"Error: In user config file '{user_config_file}'", file = sys.stderr)
+            print(f">>>: Config items ignored!", file = sys.stderr)
             print(e, file = sys.stderr)
             pass
 
@@ -268,6 +288,11 @@ domain                   = antiX
             elif v.lower() in ['false', 'no']:
                 rv = False
             res[k] = rv
+
+        # root terminal is no longer supported: never use it, whatever the
+        # config files say (also read by the shell scripts via updater_config)
+        res['reload_in_root_terminal'] = False
+        res['upgrade_in_root_terminal'] = False
 
         self.__config = res
         return self.__config

@@ -9,7 +9,7 @@
 # e0360fc3c0afcd70e5aed1cfc885bac6, 2022
 # mahmut özcan <mahmutozcan@protonmail.com>, 2022
 # Dolphin Oracle <dolphinoracle@gmail.com>, 2022
-# Mehmet Akif 9oglu, 2023
+# Mehmet Akif Dokuzoğlu, 2023
 # 
 #, fuzzy
 msgid ""
@@ -18,7 +18,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2022-01-28 02:38+0100\n"
 "PO-Revision-Date: 2017-05-11 01:14+0000\n"
-"Last-Translator: Mehmet Akif 9oglu, 2023\n"
+"Last-Translator: Mehmet Akif Dokuzoğlu, 2023\n"
 "Language-Team: Turkish (https://app.transifex.com/anticapitalista/teams/10162/tr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"

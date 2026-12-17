@@ -6,6 +6,7 @@
 # Translators:
 # Dolgopova irina, 2023
 # Victor Red, 2024
+# Andrei Stepanov, 2025
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2022-01-28 02:38+0100\n"
 "PO-Revision-Date: 2017-05-11 01:14+0000\n"
-"Last-Translator: Victor Red, 2024\n"
+"Last-Translator: Andrei Stepanov, 2025\n"
 "Language-Team: Russian (Russia) (https://app.transifex.com/anticapitalista/teams/10162/ru_RU/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -41,10 +42,10 @@ msgid "Auto-update"
 msgstr "Авто-обновление"
 
 msgid "Auto-update dpkg log(s)"
-msgstr "Лог(и) dpkg авто-обновления"
+msgstr "Журнал(ы) автообновления dpkg"
 
 msgid "Auto-update log(s)"
-msgstr "Лог(и) авто-обновления"
+msgstr "Журнал(ы) автообновления"
 
 msgid "Automatically answer 'yes' to all prompts during full/basic upgrade"
 msgstr ""
@@ -68,8 +69,8 @@ msgstr "Закрыть"
 
 msgid "For a less detailed view see 'Auto-update dpkg log(s)' or 'History'."
 msgstr ""
-"Для менее детализированного отображения смотрите 'Лог(и) dpkg авто-"
-"обновления' или 'Историю'."
+"Для менее детализированного отображения смотрите «Журнал(ы) автообновления "
+"dpkg» или «Историю»."
 
 msgid "Hide until updates available"
 msgstr "Скрыть до появления обновлений"
@@ -88,10 +89,10 @@ msgstr "Лицензия"
 
 msgid "MX Auto-update  --  unattended-upgrades dpkg log viewer"
 msgstr ""
-"MX Авто-обновление - просмотрщик логов dpkg не сопровождаемого обновления"
+"MX автообновление — просмотрщик журнала dpkg для безопасных обновлений"
 
 msgid "MX Auto-update  --  unattended-upgrades log viewer"
-msgstr "MX Авто-обновление - просмотрщик логов не сопровождаемого обновления"
+msgstr "MX автообновление — просмотрщик журнала для безопасных обновлений"
 
 msgid "MX Package Installer"
 msgstr "MX Установщик пакетов"
@@ -118,10 +119,10 @@ msgstr ""
 "MX Центр обновления - Просмотр и обновление, предпросмотр: полное обновление"
 
 msgid "No logs found."
-msgstr "Нет найденных логов."
+msgstr "Журналы не обнаружены."
 
 msgid "No unattended-upgrades dpkg log(s) found."
-msgstr "Не найдено логов dpkg для несопровождаемых обновлений."
+msgstr "Журнал(ы) dpkg для безопасных обновлений не обнаружены."
 
 msgid "No updates available"
 msgstr "Нет доступных обновлений"
