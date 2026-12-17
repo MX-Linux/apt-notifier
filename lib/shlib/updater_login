@@ -1,0 +1,32 @@
+#!/bin/bash
+# this file is part of apt-notifier package; sourced by the updater scripts
+
+# login_user: name of the user who logged in to this session
+#   1. logname (login user of the session)
+#   2. when running as root: the user who called pkexec or sudo
+#   3. the current user
+# logname fails in sessions without a utmp entry, e.g. xrdp.
+login_user() {
+    local name uid
+    name=$(logname 2>/dev/null)
+    if [ -n "$name" ] && getent passwd "$name" >/dev/null; then
+        echo "$name"
+        return 0
+    fi
+    uid=$(id -u)
+    if [ "$uid" = 0 ]; then
+        for name in "$PKEXEC_UID" "$SUDO_UID"; do
+            case "$name" in
+                ''|*[!0-9]*) continue ;;
+            esac
+            uid="$name"
+            break
+        done
+    fi
+    getent passwd "$uid" | cut -d: -f1
+}
+
+# login_home: home directory of login_user
+login_home() {
+    getent passwd "$(login_user)" | cut -d: -f6
+}

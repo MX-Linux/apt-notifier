@@ -1,9 +1,7 @@
-# languages codes with translation completness  >= 5%
-# generated with tx-complete.sh at Mon, 25 Mar 2024 17:31:03 -0500
+# languages codes with translation completness  >= 25%
+# generated with tx-complete.sh at Sat, 12 Dec 2026 17:50:13 -0500
 # 
 am
-ar
-bg
 ca
 cs
 da
@@ -21,20 +19,16 @@ he_IL
 hi
 hr
 hu
-id
-is
 it
 ja
-kk
+ka
 lt
 nb
-nb_NO
 nl
 nl_BE
 pl
 pt
 pt_BR
-ro
 ru
 ru_RU
 sk
@@ -43,7 +37,5 @@ sq
 sv
 th
 tr
-uk
-vi
 zh_CN
 zh_TW

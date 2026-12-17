@@ -6,7 +6,7 @@
 # Translators:
 # Geoff Gigg <geoffgigg@hotmail.com>, 2022
 # Jerry Bond, 2022
-# Vinzenz Vietzke <vinz@vinzv.de>, 2022
+# Vinzenz Vietzke <vv@muibox.de>, 2022
 # fehlix, 2022
 # delix02, 2022
 # Dolphin Oracle <dolphinoracle@gmail.com>, 2022

@@ -1,12 +1,32 @@
 #!/bin/bash
 
+# called as unattended_upgrades_log or unattended_upgrades_dpkg_log (symlink)
 ME=$0
 
 LOG_VIEW=/usr/bin/apt-notifier_"${ME##*/}"_view
+LOG_DIR=/var/log/unattended-upgrades
 
-# switch to root
-(( $(id -u) )) && exec pkexec "$LOG_VIEW" 
+case "${ME##*/}" in
+    unattended_upgrades_dpkg_log) LOG_GLOB="unattended-upgrades-dpkg.log*" ;;
+                               *) LOG_GLOB="unattended-upgrades.log*"      ;;
+esac
 
-$LOG_VIEW
+# need_root: true if the logs exist but the caller cannot read all of them
+# (e.g. log dir or files only readable by root and adm)
+need_root() {
+    local f
+    [ -e "$LOG_DIR" ] || return 1
+    [ -d "$LOG_DIR" ] && [ -r "$LOG_DIR" ] && [ -x "$LOG_DIR" ] || return 0
+    for f in "$LOG_DIR"/$LOG_GLOB; do
+        [ -e "$f" ] || continue
+        [ -r "$f" ] || return 0
+    done
+    return 1
+}
 
-exit 0
+# switch to root only if needed
+if (( $(id -u) )) && need_root; then
+    exec pkexec "$LOG_VIEW"
+fi
+
+exec "$LOG_VIEW"

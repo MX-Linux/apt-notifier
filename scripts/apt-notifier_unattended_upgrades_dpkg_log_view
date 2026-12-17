@@ -1,42 +1,89 @@
 #!/bin/bash
+#
+# apt-notifier_unattended_upgrades_dpkg_log_view - show the unattended-upgrades
+# dpkg log(s); part of apt-notifier package
+#
+# Output to a terminal: less in secure mode, starting at the first dpkg run
+# of the latest day. Otherwise (GUI viewer reads the output): plain text.
+#
+# May run as root (pkexec): no shell escapes in less, no temp files, and
+# less reads from a here-string (no pipe, no "Broken pipe" on quit).
 
-#test to see if started by apt-notifier.py,
-#if it was resize terminal window to 67% of screenwidth & screenheight,
-#and reposition to the center of screen
-#sleep 1
-#ps axjf | grep ^[[:space:]]*$$ -B7 -E | grep apt-notifier.py$ -qo
-#if [ "$?" = "0" ]
-#  then
-#    IFS='x' read screenWidth screenHeight < <(xdpyinfo | grep dimensions | grep -o '[0-9x]*' | head -n1)
-#    xdotool getactivewindow windowsize --usehints 67% 67%
-#    read width height < <(xdotool getactivewindow getwindowgeometry --shell | head -5 | tail -2 | cut -f2 -d= | sed ':a;N;$!ba;s/\n/ /g')
-#    newPosX=$(((screenWidth-width)/2))
-#    newPosY=$(((screenHeight-height)/2))
-#    xdotool getactivewindow windowmove "$newPosX" "$newPosY"
-#fi
-
-ShowUnattendedUpgradesDpkgLogs()
-{
- ls -1tr /var/log/unattended-upgrades/unattended-upgrades-dpkg.log* |\
- xargs zcat -fq                                                     |\
- sed 's/%\x0D/%\n/g'                                                |\
- grep -v %$
-}
+LOG_DIR=/var/log/unattended-upgrades
+LOG_NAME=unattended-upgrades-dpkg.log
 
 #set strings using translations from the apt-notfier.py python script
 #define a wrapper function so xgettext will ignore the strings here
 mygettext() { gettext "$@"; }
+
  LessPrompt=$(mygettext -d apt-notifier "Press 'h' for help, 'q' to quit")
 NoLogsFound=$(mygettext -d apt-notifier "No logs found.")
 
+# log files, oldest first: name.N.gz ... name.1.gz, name
+log_files() {
+    local f n
+    shopt -s nullglob
+    for f in "$LOG_DIR/$LOG_NAME".*; do
+        n=${f#"$LOG_DIR/$LOG_NAME".}
+        n=${n%%.*}
+        case "$n" in
+            ''|*[!0-9]*) continue ;;
+        esac
+        printf '%s\t%s\n' "$n" "$f"
+    done | sort -rn | cut -f2-
+    [ -f "$LOG_DIR/$LOG_NAME" ] && printf '%s\n' "$LOG_DIR/$LOG_NAME"
+}
 
-if [ -f /var/log/unattended-upgrades/unattended-upgrades-dpkg.log ]
-  then 
-    StartOfLatestDpkgLogEntries="$(ShowUnattendedUpgradesDpkgLogs | grep ^\( -B1 | grep -v -e^\( -e\-\- | grep [:][0-5][0-9][:] | cut -f1-2 -d: | rev | cut -c5- | rev | sort -u | tail -1)"
-    StartOfLatestDpkgLogEntries="$(ShowUnattendedUpgradesDpkgLogs | grep "$StartOfLatestDpkgLogEntries" -m1)"
-    ShowUnattendedUpgradesDpkgLogs | less -~ -R --prompt="--less--[$LessPrompt]" -p "$StartOfLatestDpkgLogEntries"
-  else
-    echo -e \\n"${NoLogsFound}"\\n | less -~ -R --prompt="--less--[$LessPrompt]"
+# log text, made readable: progress output (carriage returns, "...  45%",
+# "(Reading database ... " in any language) removed, empty lines squeezed
+log_text() {
+    zcat -fq -- "$@" |
+    sed -e 's/\r$//' |
+    tr '\r' '\n' |
+    sed -e '/%$/d' -e '/^([^)]* \.\.\. /d' |
+    cat -s
+}
+
+# line number of the first dpkg run of the latest day
+# ("Log started: YYYY-MM-DD  HH:MM:SS", written by apt, not translated)
+start_line() {
+    awk '
+        /^Log started: / { n++; start[n] = NR; day[n] = $3 }
+        END {
+            if (!n) exit
+            for (i = 1; i <= n; i++) if (day[i] == day[n]) { print start[i]; exit }
+        }
+    ' <<<"$1"
+}
+
+# show text: less (secure) on a terminal, else plain output
+# $2: less start command, e.g. +12g or +G
+# LESSCHARSET=dos: less 590 (bookworm) garbles UTF-8 in the translated
+# prompt (e.g. "Dr^@\xbccken"); with dos all 8-bit bytes pass through.
+show() {
+    if [ -t 1 ]; then
+        LESSSECURE=1 LESSOPEN= LESSCLOSE= LESSKEY= LESSKEYIN= LESSCHARSET=dos \
+        less -~ -R --prompt="--less--[$LessPrompt]" ${2:+"$2"} <<<"$1"
+    else
+        printf '%s\n' "$1"
+    fi
+}
+
+mapfile -t FILES < <(log_files)
+
+if [ ${#FILES[@]} -eq 0 ]; then
+    show $'\n'"${NoLogsFound}"$'\n'
+    exit 0
 fi
-  
-exit
+
+TEXT=$(log_text "${FILES[@]}")
+
+# start at the first dpkg run of the latest day, else at the end
+START=$(start_line "$TEXT")
+if [ -n "$START" ]; then
+    show "$TEXT" "+${START}g"
+else
+    show "$TEXT" "+G"
+fi
+
+exit 0

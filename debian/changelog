@@ -1,3 +1,17 @@
+apt-notifier (26.12.01) mx; urgency=medium
+
+  * Hardening of log viewers and config handling,
+    thanks to oz9un for the report.
+  * Log viewers: reworked, start at the latest run, clearer layout,
+    less in secure mode, use pkexec only when needed.
+  * Config values are shell-quoted for the helper scripts.
+  * Reload and upgrade always run in the user terminal.
+  * Remote sessions (RDP, SSH): reload and upgrade with admin password.
+  * polkit: log viewer prompts show the log viewer name.
+  * Translations update.
+
+ -- fehlix <fehlix@mxlinux.org>  Wed, 16 Dec 2026 18:52:16 -0500
+
 apt-notifier (24.09.01) mx; urgency=medium
 
   * Fix: Close only current window with clicking on [x], not MX Updater.

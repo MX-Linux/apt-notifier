@@ -10,7 +10,9 @@ fi
 # UpgradeType:  dist-upgrade or upgrade
 UpgradeCounts=""
 DistUpgradeCounts=""
-UpgradeType=$(grep -m1 ^UpgradeType /home/"$(logname)"/.config/apt-notifierrc 2>/dev/null | cut -f2 -d= )
+# login user and home (logname alone fails e.g. in xrdp sessions)
+. /usr/lib/apt-notifier/shlib/updater_login
+UpgradeType=$(grep -m1 ^UpgradeType "$(login_home)"/.config/apt-notifierrc 2>/dev/null | cut -f2 -d= )
 
 if [ "$UpgradeType" != "upgrade" ]; then
        UpgradeType="dist-upgrade"

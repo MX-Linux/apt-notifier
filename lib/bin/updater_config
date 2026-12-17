@@ -1,6 +1,8 @@
 #!/usr/bin/python3
 
 import json
+import re
+import shlex
 import sys
 sys.path.append("/usr/lib/apt-notifier/modules")
 
@@ -33,6 +35,9 @@ if sys.argv[1] in ['-s', '--shell', '-p', '--python','-d', '--dump']:
 else:
     usage()
 
+SHELL_KEY = re.compile(r'^[A-Za-z_][A-Za-z0-9_]*$')
+CONTROL_CHARS = re.compile(r'[\x00-\x1f\x7f]')
+
 def run_config():
     global opt
     conf = AptNotifierConfig()
@@ -44,8 +49,17 @@ def run_config():
                 res[k] = 'true'
             elif v == False:
                 res[k] = 'false'
+        # The output is eval'ed by bash, also as root (updater_action and
+        # others), while the values come from the calling user's config file.
+        # So: only keys that are plain identifiers, no control characters in
+        # values, and every key and value shell-quoted.
         print("(")
-        list(map(lambda x: print(f'["{x[0]}"]="{x[1]}"'), sorted(list(res.items()))))
+        for k, v in sorted(res.items()):
+            k = str(k)
+            if not SHELL_KEY.match(k):
+                continue
+            v = CONTROL_CHARS.sub('', str(v))
+            print(f'[{shlex.quote(k)}]={shlex.quote(v)}')
         print(")")
     elif opt in ['-p', '--python']:
         import pprint

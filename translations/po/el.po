@@ -7,7 +7,7 @@
 # Geoff Gigg <geoffgigg@hotmail.com>, 2022
 # anticapitalista <anticapitalista@riseup.net>, 2022
 # Dolphin Oracle <dolphinoracle@gmail.com>, 2022
-# Ioannis LM, 2023
+# Ioannis LM, 2025
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2022-01-28 02:38+0100\n"
 "PO-Revision-Date: 2017-05-11 01:14+0000\n"
-"Last-Translator: Ioannis LM, 2023\n"
+"Last-Translator: Ioannis LM, 2025\n"
 "Language-Team: Greek (https://app.transifex.com/anticapitalista/teams/10162/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -40,7 +40,7 @@ msgid "About MX Updater"
 msgstr "Περί του MX Ενημερώσεις"
 
 msgid "Auto-update"
-msgstr "Αυτόματη ενημέρωση"
+msgstr "Αυτόματες ενημερώσεις"
 
 msgid "Auto-update dpkg log(s)"
 msgstr "Αυτόματη ενημέρωση αρχείου(ων) καταγραφής dpkg"
@@ -50,11 +50,11 @@ msgstr "Αυτόματη ενημέρωση αρχείου(ων) καταγρα�
 
 msgid "Automatically answer 'yes' to all prompts during full/basic upgrade"
 msgstr ""
-"Αυτόματη απάντηση 'ναι' σε όλες τις προτροπές κατά την πλήρη/βασική "
+"Αυτόματη απάντηση 'ναι' σε όλες τις ερωτήσεις κατά την πλήρη/βασική "
 "αναβάθμιση"
 
 msgid "Automatically answer 'yes' to all prompts during upgrade"
-msgstr "Αυτόματη απάντηση 'ναι' σε όλες τις προτροπές κατά την αναβάθμιση"
+msgstr "Αυτόματη απάντηση 'ναι' σε όλες τις ερωτήσεις κατά την αναβάθμιση"
 
 msgid "Cancel"
 msgstr "Άκυρο"
@@ -83,18 +83,19 @@ msgid "Icons"
 msgstr "Εικονίδια"
 
 msgid "Left-click behaviour   (when updates are available)"
-msgstr "Αριστερό κλικ (όταν υπάρχουν διαθέσιμες ενημερώσεις)"
+msgstr "Αριστερό κλικ   (όταν υπάρχουν διαθέσιμες ενημερώσεις)"
 
 msgid "License"
 msgstr "Άδεια"
 
 msgid "MX Auto-update  --  unattended-upgrades dpkg log viewer"
 msgstr ""
-"MX Αυτόματη ενημέρωση -- αρχείο αλλαγών των αναβαθμίσεων dpkg χωρίς επίβλεψη"
+"MX Αυτόματη ενημέρωση -- αρχείο αλλαγών των αυτοματοποιημένων αναβαθμίσεων "
+"dpkg"
 
 msgid "MX Auto-update  --  unattended-upgrades log viewer"
 msgstr ""
-"MX Αυτόματη ενημέρωση -- αρχείο αλλαγών των αναβαθμίσεων χωρίς επίβλεψη"
+"MX Αυτόματη ενημέρωση -- αρχείο αλλαγών των αυτοματοποιημένων αναβαθμίσεων"
 
 msgid "MX Package Installer"
 msgstr "MX Εγκατάσταση πακέτων"
@@ -123,7 +124,8 @@ msgid "No logs found."
 msgstr "Δεν βρέθηκαν αρχεία αλλαγών."
 
 msgid "No unattended-upgrades dpkg log(s) found."
-msgstr "Δεν βρέθηκε αρχείο(α) αλλαγών των αναβαθμίσεων dpkg χωρίς επίβλεψη."
+msgstr ""
+"Δεν βρέθηκε αρχείο(α) αλλαγών των αυτοματοποιημένων αναβαθμίσεων dpkg."
 
 msgid "No updates available"
 msgstr "Δεν υπάρχουν διαθέσιμες ενημερώσεις"
@@ -168,11 +170,10 @@ msgid "Synaptic Help"
 msgstr "Βοήθεια του Synaptic"
 
 msgid "Tray applet to notify of system and application updates"
-msgstr ""
-"Εφαρμογή ειδοποίησης για τις ενημερώσεις του συστήματος και των εφαρμογών"
+msgstr "Εφαρμογή ειδοποίησης για τις ενημερώσεις συστήματος και εφαρμογών"
 
 msgid "Unattended-upgrades"
-msgstr "Αναβαθμίσεις χωρίς επίβλεψη"
+msgstr "Αυτοματοποιημένες αναβαθμίσεις"
 
 msgid "Unneeded packages are installed that can be removed."
 msgstr "Περιττά εγκαταστημένα πακέτα που μπορεί να αφαιρεθούν"
@@ -215,11 +216,12 @@ msgstr[1] "Έχετε {num} νέες διαθέσιμες ενημερώσεις
 
 msgid "automatically close terminal window when full/basic upgrade complete"
 msgstr ""
-"κλείσιμο παραθύρου του τερματικού όταν ολοκληρωθεί η πλήρης/βασική "
+"αυτόματο κλείσιμο του παραθύρου τερματικού όταν ολοκληρωθεί η πλήρης/βασική "
 "αναβάθμιση"
 
 msgid "automatically close terminal window when upgrade complete"
-msgstr "κλείσιμο παραθύρου του τερματικού όταν ολοκληρωθεί η αναβάθμιση"
+msgstr ""
+"αυτόματο κλείσιμο του παραθύρου τερματικού όταν ολοκληρωθεί η αναβάθμιση"
 
 msgid "basic upgrade"
 msgstr "βασική αναβάθμιση"
@@ -238,7 +240,7 @@ msgid "full upgrade"
 msgstr "πλήρης αναβάθμιση"
 
 msgid "full upgrade   (recommended)"
-msgstr "πλήρης αναβάθμιση (συνιστάται)"
+msgstr "πλήρης αναβάθμιση   (συνιστάται)"
 
 msgid "full upgrade complete (or was canceled)"
 msgstr "Η πλήρης αναβάθμιση ολοκληρώθηκε (ή ακυρώθηκε)"
@@ -253,13 +255,13 @@ msgid "press any key to close"
 msgstr "πατήστε οποιοδήποτε πλήκτρο να κλείσει"
 
 msgid "press any key to stop automatic closing"
-msgstr "Πατήστε οποιοδήποτε πλήκτρο για να σταματήσετε το αυτόματο κλείσιμο"
+msgstr "πατήστε οποιοδήποτε πλήκτρο για να σταματήσετε το αυτόματο κλείσιμο"
 
 msgid "pulse"
 msgstr "pulse"
 
 msgid "start MX Updater at login"
-msgstr "εκκίνηση του MX Ενημερώσεις κατά τη σύνδεση"
+msgstr "εκκίνηση του MX Ενημερώσεις με τη σύνδεση"
 
 msgid "switch to basic upgrade"
 msgstr "αλλαγή σε βασική αναβάθμιση"
@@ -268,7 +270,7 @@ msgid "switch to full upgrade"
 msgstr "αλλαγή σε πλήρη αναβάθμιση"
 
 msgid "this terminal window can now be closed"
-msgstr "αυτό το παράθυρο τερματικού μπορεί τώρα να κλείσει"
+msgstr "τώρα αυτό το παράθυρο τερματικού μπορεί να κλείσει"
 
 msgid "update automatically   (will not add new or remove existing packages)"
 msgstr ""
@@ -278,11 +280,10 @@ msgid "upgrade"
 msgstr "αναβάθμιση"
 
 msgid "use desktop notifications"
-msgstr "χρήση ειδοποιήσεων στην επιφάνεια εργασίας"
+msgstr "ειδοποιήσεις στην επιφάνεια εργασίας"
 
 msgid "use transparent interior for no-updates wireframe"
-msgstr ""
-"χρήση εσωτερικής διαφάνειας στο wireframe όταν δεν υπάρχουν ενημερώσεις"
+msgstr "διαφανή εικονίδια wireframe όταν δεν υπάρχουν ενημερώσεις"
 
 msgid "wireframe"
 msgstr "wireframe"

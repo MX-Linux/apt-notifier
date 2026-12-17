@@ -43,6 +43,7 @@ lib/policy/org.mxlinux.apt-notifier.unattended_upgrades_dpkg_log_view.policy   u
 lib/policy/org.mxlinux.apt-notifier.unattended_upgrades_log_view.policy        usr/share/polkit-1/actions
 lib/shlib/updater_aptpref                                         usr/lib/apt-notifier/shlib
 lib/shlib/updater_shlib                                           usr/lib/apt-notifier/shlib
+lib/shlib/updater_login                                           usr/lib/apt-notifier/shlib
 license.html                                                      usr/share/doc/apt-notifier
 LICENSE                                                           usr/share/doc/apt-notifier
 LICENSE_notify2                                                   usr/share/doc/apt-notifier

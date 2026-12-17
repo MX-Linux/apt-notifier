@@ -5,7 +5,7 @@
 # 
 # Translators:
 # Dolphin Oracle <dolphinoracle@gmail.com>, 2022
-# Besnik Bleta <besnik@programeshqip.org>, 2022
+# Besnik Bleta <besnik@programeshqip.org>, 2025
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +14,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2022-01-28 02:38+0100\n"
 "PO-Revision-Date: 2017-05-11 01:14+0000\n"
-"Last-Translator: Besnik Bleta <besnik@programeshqip.org>, 2022\n"
+"Last-Translator: Besnik Bleta <besnik@programeshqip.org>, 2025\n"
 "Language-Team: Albanian (https://app.transifex.com/anticapitalista/teams/10162/sq/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -55,16 +55,16 @@ msgid "Automatically answer 'yes' to all prompts during upgrade"
 msgstr "Përgjigje e automatizuar “po” për krejt hapat gjatë përmirësimi"
 
 msgid "Cancel"
-msgstr "Anullo"
+msgstr "Anuloje"
 
 msgid "Changelog"
-msgstr "Ndryshimet"
+msgstr "Regjistër ndryshimesh"
 
 msgid "Check for Updates"
 msgstr "Kontrollo për Përditësime"
 
 msgid "Close"
-msgstr "Mbyll"
+msgstr "Mbylle"
 
 msgid "For a less detailed view see 'Auto-update dpkg log(s)' or 'History'."
 msgstr ""
@@ -84,7 +84,7 @@ msgid "Left-click behaviour   (when updates are available)"
 msgstr "Sjellje e klikimit me të majtin (kur ka përditësime)"
 
 msgid "License"
-msgstr "Liçensa"
+msgstr "Licencë"
 
 msgid "MX Auto-update  --  unattended-upgrades dpkg log viewer"
 msgstr ""
@@ -138,7 +138,7 @@ msgid "Quit"
 msgstr "Mbylle"
 
 msgid "Reload"
-msgstr "Ringarko"
+msgstr "Ringarkoje"
 
 msgid ""
 "Reload the package information to become informed about new, removed or "
@@ -282,7 +282,7 @@ msgid "use transparent interior for no-updates wireframe"
 msgstr ""
 
 msgid "wireframe"
-msgstr ""
+msgstr "kornizë"
 
 #. TRANSLATORS: Fill in all plural forms. The parenthesized expression '{num}'
 #. is replaced by the actual number of updates available at runtime.

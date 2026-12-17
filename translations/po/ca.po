@@ -5,8 +5,9 @@
 # 
 # Translators:
 # Geoff Gigg <geoffgigg@hotmail.com>, 2022
-# Eduard Selma <selma@tinet.cat>, 2022
+# Eduard Selma <eduard@selma.cat>, 2022
 # Dolphin Oracle <dolphinoracle@gmail.com>, 2022
+# Davidmp <medipas@gmail.com>, 2025
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2022-01-28 02:38+0100\n"
 "PO-Revision-Date: 2017-05-11 01:14+0000\n"
-"Last-Translator: Dolphin Oracle <dolphinoracle@gmail.com>, 2022\n"
+"Last-Translator: Davidmp <medipas@gmail.com>, 2025\n"
 "Language-Team: Catalan (https://app.transifex.com/anticapitalista/teams/10162/ca/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -96,7 +97,7 @@ msgstr ""
 "MX Auto-update  Visualitzador dels registres d'actualitzacions automàtiques"
 
 msgid "MX Package Installer"
-msgstr "MX Package Installer"
+msgstr "Instal·lador de paquets de l'MX"
 
 #. The autostart desktop entry name will be shown within the list of autostart
 #. entries.
@@ -152,7 +153,7 @@ msgid "Restart MX Updater"
 msgstr "Torna a iniciar MX Updater"
 
 msgid "Running apt-get autoremove, if you are unsure type 'n'."
-msgstr "Executant apt-get autoremove, si no esteu segurs entreu 'n'."
+msgstr "S'executa apt-get autoremove. Si no ho teniu clar, escriviu \"n\"."
 
 msgid ""
 "Switches the type of Upgrade that will be performed, alternating back and "
@@ -188,7 +189,7 @@ msgid "Using basic upgrade (not recommended)"
 msgstr "Usant l'actualització bàsica (no recomanat)"
 
 msgid "Using full upgrade"
-msgstr "Usant l'actualització completa"
+msgstr "S'usa l'actualització completa"
 
 msgid "View and Upgrade"
 msgstr "Veure i actualitzar"
@@ -218,7 +219,7 @@ msgstr ""
 
 msgid "automatically close terminal window when upgrade complete"
 msgstr ""
-"tanca automàticament la finestra del terminal en acabar l'actualització"
+"Tanca automàticament la finestra del terminal en acabar l'actualització."
 
 msgid "basic upgrade"
 msgstr "actualització bàsica"
@@ -234,13 +235,13 @@ msgid "classic"
 msgstr "clàssic"
 
 msgid "full upgrade"
-msgstr "actualització completa"
+msgstr "Actualització completa"
 
 msgid "full upgrade   (recommended)"
-msgstr "actualització completa (recomanat)"
+msgstr "Actualització completa (recomanat)"
 
 msgid "full upgrade complete (or was canceled)"
-msgstr "s'ha acabat l'actualització completa (o s'ha cancel·lat)"
+msgstr "S'ha acabat l'actualització completa (o s'ha cancel·lat)"
 
 msgid "opens MX Updater 'View and Upgrade' window"
 msgstr "Obre la finestra de MX Updater 'Veure i actualitzar' "
@@ -264,7 +265,7 @@ msgid "switch to basic upgrade"
 msgstr "canvia a actualització bàsica"
 
 msgid "switch to full upgrade"
-msgstr "canvia a actualització completa"
+msgstr "Canvia a actualització completa"
 
 msgid "this terminal window can now be closed"
 msgstr "ara podeu tancar la finestra"

@@ -14,12 +14,12 @@ echodo() {
 mkdir -p .tx
 cat <<EOF > .tx/config
 [main]
-host = https://app.transifex.com
+host = https://www.transifex.com
 
 [o:anticapitalista:p:antix-development:r:apt-notifier]
 
 file_filter = po/<lang>.po
-minimum_perc = 5
+minimum_perc = 25
 source_file = apt-notifier.pot
 source_lang = en
 type = PO
@@ -33,4 +33,6 @@ mkdir po
 # get all translations
 RESOURCE="antix-development.apt-notifier"
 echodo ${TXBIN} pull --force  --all "$RESOURCE"
+[ -f po/en_US.po ] && echodo rm po/en_US.po
+
 

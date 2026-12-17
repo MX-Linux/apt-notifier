@@ -5,8 +5,11 @@
 
 ME=${0##*/}
 
+# login user and home (logname alone fails e.g. in xrdp sessions)
+. /usr/lib/apt-notifier/shlib/updater_login
+
 if [ "${DEBUG_APT_NOTIFIER-false}" = "true" ]; then
-	LOG=/tmp/apt_notifier_debug_${ME}_$(logname).log
+	LOG=/tmp/apt_notifier_debug_${ME}_$(login_user).log
 	echo "$(date -R) : $0 $@" >> $LOG
 	exec > >( tee -a "$LOG") 2>&1  
 fi
@@ -83,7 +86,7 @@ fi
 # check argv opts 
 if [ "${CheckType}" = "both" ] ; then
     # get UpgradeType to count from apt-notifierrc
-    if grep -sq '^UpgradeType=upgrade' /home/"$(logname)"/.config/apt-notifierrc 2>/dev/null; then
+    if grep -sq '^UpgradeType=upgrade' "$(login_home)"/.config/apt-notifierrc 2>/dev/null; then
         UpgradeType="upgrade"
     else
         UpgradeType="dist-upgrade"
@@ -92,7 +95,7 @@ fi
 
 if [ -z "${CheckType}" ]; then
     # nope - so we get UpgradeType to count from apt-notifierrc
-    if grep -sq '^UpgradeType=upgrade' /home/"$(logname)"/.config/apt-notifierrc 2>/dev/null; then
+    if grep -sq '^UpgradeType=upgrade' "$(login_home)"/.config/apt-notifierrc 2>/dev/null; then
         CheckType="upgrade"
         UpgradeType="upgrade"
     else
